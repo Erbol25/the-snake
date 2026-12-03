@@ -49,7 +49,6 @@ class GameObject:
 
     def draw(self):
         """Отрисовывает обьект.Переопределяется в дочерних классах."""
-        pass
 
 
 class Apple(GameObject):
@@ -128,7 +127,7 @@ class Snake(GameObject):
     def reset(self):
         """Возвращает змейку в начальное состояние."""
         self.length = 1
-        self.positions = [(SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)]
+        self.positions = [self.position]
         self.direction = choice([UP, DOWN, LEFT, RIGHT])
         self.next_direction = None
         self.last = None
